@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>マイ番組表</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 上部ヘッダー -->
+  <header class="app-header">
+    <div class="header-title">番組表（東海・岐阜）</div>
+    <div class="date-nav">
+      <button id="prev-day">◀ 前日</button>
+      <span id="current-date">今日 12/05(土)</span>
+      <button id="next-day">翌日 ▶</button>
+    </div>
+  </header>
+
+  <!-- 番組表メインエリア -->
+  <main class="epg-container">
+    <div class="epg-grid" id="epg-grid">
+      <!-- JavaScriptで時間軸・放送局・番組枠を自動生成します -->
+    </div>
+  </main>
+
+  <!-- 番組詳細ポップアップ（モーダル） -->
+  <div id="program-modal" class="modal hidden">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-content">
+      <div class="modal-header">
+        <span id="modal-genre" class="genre-badge">ジャンル</span>
+        <button id="close-modal" class="close-btn">✕</button>
+      </div>
+      <h2 id="modal-title" class="modal-title">番組タイトル</h2>
+      <p id="modal-time" class="modal-time">放送局 / 20:00〜21:00</p>
+      <div class="modal-section">
+        <h3>番組内容</h3>
+        <p id="modal-desc">ここに番組の詳細内容が表示されます。</p>
+      </div>
+      <div class="modal-section">
+        <h3>出演者・キャスト</h3>
+        <p id="modal-cast">出演者情報</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
